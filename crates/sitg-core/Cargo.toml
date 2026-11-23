@@ -1,0 +1,15 @@
+[package]
+name = "sitg-core"
+version = "0.1.0"
+edition = "2021"
+description = "SITG organelle A — core storage, idempotency, receipts, audit (A-001..A-010, I-001, I-002)"
+
+[dependencies]
+sitg-types = { path = "../sitg-types" }
+uuid = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+rusqlite = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }

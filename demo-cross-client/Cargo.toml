@@ -1,0 +1,28 @@
+# Standalone crate (empty [workspace] keeps it out of the parent sitg
+# workspace — the demo must not touch sitg's own build).
+[workspace]
+
+[package]
+name = "sitg-demo-cross-client"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "sitg-demo"
+path = "src/main.rs"
+
+[lib]
+name = "sitg_demo_cross_client"
+path = "src/lib.rs"
+
+[dependencies]
+sitg-core = { path = "../crates/sitg-core" }
+sitg-types = { path = "../crates/sitg-types" }
+sitg-encounters = { path = "../crates/sitg-encounters" }
+sitg-claims = { path = "../crates/sitg-claims" }
+sitg-disputes = { path = "../crates/sitg-disputes" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4", "v5", "serde"] }
+
+[dev-dependencies]

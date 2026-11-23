@@ -1,0 +1,164 @@
+{
+  "product": "sitg-demo:competitive-intel:prospect-self",
+  "domain": "competitive-intel",
+  "client_shape": "prospect-self",
+  "dataset": "managestrata-teardown-2026-10-10",
+  "dataset_encounter_op": "63f58fd6-8241-5379-9c44-2c3c36a34726",
+  "policy_version": "demo-policy-v1",
+  "print_op_id": "9dc5bb60-a4ba-586f-8f2e-ab97ec4c7f9d",
+  "print_receipt_id": "35062ce8-ebe1-5b4a-8833-839cf053946e",
+  "claims": [
+    {
+      "key": "k5-pricing",
+      "claim_id": "1e265766-b1e3-5c37-a22a-5ca3434d80fe",
+      "content": "ManageStrata prices 2–5× above market at most sizes (e.g. $99/mo vs StrataPress $31.25/mo at 25 units).",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §3 (computed from public pricing pages)",
+      "epistemic_status": "SUPPORTED",
+      "epistemic_rationale": "inference from measured inputs; model-dependent, stated as such",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "e1b0aa7e-2043-55d2-8d80-db982545c767",
+      "claim_receipt_id": "83637efc-7f7c-5567-807f-f4384ce9878c",
+      "evidence": [
+        {
+          "evidence_id": "1691a365-91ca-50cb-bf3f-6a9e19738224",
+          "sha256": "52466af2cd30b07c7fe76ecd71f5399472cac61caad760e83a2b08f584415dec",
+          "provenance": "TEARDOWN.md §3 — both figures read from the vendors' public pricing pages, 2026-10-10. Ratio computed from the two published numbers.",
+          "source_relation": "firsthand",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "Both prices read from public pricing pages; ratio computed from the two numbers.",
+          "evidence_op_id": "b4714a2e-e330-5819-9358-4c1cbdd3ca4b",
+          "evidence_receipt_id": "63371b61-0f6c-5b60-bfcb-d205393a5313"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    },
+    {
+      "key": "k6-allowance",
+      "claim_id": "0d344545-e572-5f02-9432-c1bbb2725d94",
+      "content": "ManageStrata's flat 1,000-AI-action allowance against per-usage inference cost is a structural margin compression: ~$8–$35/mo raw LLM cost inside a $99/mo plan.",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §3 (inference on API rates)",
+      "epistemic_status": "SUPPORTED",
+      "epistemic_rationale": "inference from measured inputs; model-dependent, stated as such",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "8c58e614-05a3-5f21-9de6-59e89818a109",
+      "claim_receipt_id": "819d3b02-d969-5ce2-86dd-96b289cc0796",
+      "evidence": [
+        {
+          "evidence_id": "24548381-2a21-55f1-96ec-47ac0c1742d4",
+          "sha256": "d46403e7c98bbca6257721deb930a66f620c1062717cd2d27666ab26323efcd7",
+          "provenance": "TEARDOWN.md §3 — INFERENCE, not measurement. Allowance figure from ManageStrata's public pricing page; token math from published mid-tier API rates. Model assumptions stated in the teardown.",
+          "source_relation": "inference",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "Allowance from the pricing page; unit cost from published API rates. The conclusion is inference, stated as such.",
+          "evidence_op_id": "4d161681-61f8-59b8-86a7-05eb89ac2558",
+          "evidence_receipt_id": "9a11c9c2-495e-5639-bee0-91f4728338ed"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no firsthand evidence: the claim rests on reports, not direct capture",
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    },
+    {
+      "key": "k7-nocustomers",
+      "claim_id": "633393c5-26a3-5d08-ab9b-5bea209ab026",
+      "content": "ManageStrata has no disclosed customers or revenue.",
+      "quotation_type": "paraphrase",
+      "attribution": "absence across public pages (observed 2026-10-10)",
+      "epistemic_status": "UNVERIFIED",
+      "epistemic_rationale": "rests on absence across public pages; absence of disclosure is not proof",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "0b438735-c2f1-55c1-ae24-d13f18464439",
+      "claim_receipt_id": "2a2a16b0-020f-5d60-92f9-4c2f6b99e99f",
+      "evidence": [
+        {
+          "evidence_id": "1dc896c1-03a2-59da-a056-183fe16caebc",
+          "sha256": "90d658e4a1a8338b0dbf5fdc7084756e4cfe98250f459dad1fd706b6bbdcfbaa",
+          "provenance": "TEARDOWN.md §4 — absence observed across ManageStrata's public pages (site, registry, socials), 2026-10-10. Absence of public disclosure is not proof of zero customers; the burden of disclosure is the seller's.",
+          "source_relation": "inference",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "No logos, names, or case studies found on public pages. Absence of disclosure observed; not proof of zero customers.",
+          "evidence_op_id": "a1fe8f9d-f7f7-5e64-b644-6e75a4e21e14",
+          "evidence_receipt_id": "16af2d79-76da-5af4-8912-2a11a3bfad77"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no firsthand evidence: the claim rests on reports, not direct capture",
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    },
+    {
+      "key": "k1-csp",
+      "claim_id": "4d09224e-f2c7-5807-a5c2-33496e4c4e02",
+      "content": "ManageStrata's login page serves Content-Security-Policy with script-src 'unsafe-inline' 'unsafe-eval'.",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §2 (measured response headers)",
+      "epistemic_status": "VERIFIED",
+      "epistemic_rationale": "firsthand capture with documented methodology; no contradictions",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "8c718388-eb9b-5c39-b4eb-9eb2b13b864f",
+      "claim_receipt_id": "98009342-c341-55e8-a464-f88631857609",
+      "evidence": [
+        {
+          "evidence_id": "25e93577-e8c7-5190-a7e3-0f46adbe837d",
+          "sha256": "c0b56cad104d536167819d92404fa58e65bf0bf82b8d07a620bf7d6c1a058662",
+          "provenance": "TEARDOWN.md §2 Weakness 1 — captured from live response headers of managestrata.ca/login, 2026-10-11 ~01:57Z. Passive public-surface recon: DNS, headers, normal page fetches. No scanning, no auth attempts.",
+          "source_relation": "firsthand",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "Header capture shows the exact CSP directives on the login page response.",
+          "evidence_op_id": "da4720f7-9470-55c5-aa42-f3ddb1cd2cf5",
+          "evidence_receipt_id": "04d9d093-3b4e-5a98-ba86-d56c3a8e91e2"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    },
+    {
+      "key": "k2-dmarc",
+      "claim_id": "414f1408-5830-5e83-a1cf-4eca90b7e717",
+      "content": "managestrata.ca publishes no DMARC record at the apex.",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §2 (measured DNS)",
+      "epistemic_status": "VERIFIED",
+      "epistemic_rationale": "firsthand capture with documented methodology; no contradictions",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "fe5898fe-4ed0-5669-a043-6a9c30ce1955",
+      "claim_receipt_id": "a2c82b4f-424d-57ff-8292-4f3b131d3441",
+      "evidence": [
+        {
+          "evidence_id": "eefa3a47-91a9-5ba1-9ca8-161a3e79e6f6",
+          "sha256": "b086cc28d4054c55fbdfd5b2d20a39b34493f66ada2affe1481a5f390dd6cf60",
+          "provenance": "TEARDOWN.md §2 Weakness 2 — DNS TXT lookup against managestrata.ca apex, 2026-10-10. No DMARC record returned. Passive public-surface recon.",
+          "source_relation": "firsthand",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "DNS TXT query at the apex returned no DMARC record.",
+          "evidence_op_id": "ae158874-b217-58e8-8416-c01d4ff6ceea",
+          "evidence_receipt_id": "f670c6ba-7f79-5271-bebe-ff04441901b4"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    }
+  ]
+}

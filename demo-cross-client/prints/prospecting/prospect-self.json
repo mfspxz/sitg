@@ -1,0 +1,102 @@
+{
+  "product": "sitg-demo:prospecting:prospect-self",
+  "domain": "prospecting",
+  "client_shape": "prospect-self",
+  "dataset": "managestrata-teardown-2026-10-10",
+  "dataset_encounter_op": "63f58fd6-8241-5379-9c44-2c3c36a34726",
+  "policy_version": "demo-policy-v1",
+  "print_op_id": "a5d9d788-fec7-58bf-bb50-d6bf7332af3b",
+  "print_receipt_id": "3799ed7f-8eb9-5691-b5e8-847f3f6b55c8",
+  "claims": [
+    {
+      "key": "k1-csp",
+      "claim_id": "4d09224e-f2c7-5807-a5c2-33496e4c4e02",
+      "content": "ManageStrata's login page serves Content-Security-Policy with script-src 'unsafe-inline' 'unsafe-eval'.",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §2 (measured response headers)",
+      "epistemic_status": "VERIFIED",
+      "epistemic_rationale": "firsthand capture with documented methodology; no contradictions",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "8c718388-eb9b-5c39-b4eb-9eb2b13b864f",
+      "claim_receipt_id": "98009342-c341-55e8-a464-f88631857609",
+      "evidence": [
+        {
+          "evidence_id": "25e93577-e8c7-5190-a7e3-0f46adbe837d",
+          "sha256": "c0b56cad104d536167819d92404fa58e65bf0bf82b8d07a620bf7d6c1a058662",
+          "provenance": "TEARDOWN.md §2 Weakness 1 — captured from live response headers of managestrata.ca/login, 2026-10-11 ~01:57Z. Passive public-surface recon: DNS, headers, normal page fetches. No scanning, no auth attempts.",
+          "source_relation": "firsthand",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "Header capture shows the exact CSP directives on the login page response.",
+          "evidence_op_id": "da4720f7-9470-55c5-aa42-f3ddb1cd2cf5",
+          "evidence_receipt_id": "04d9d093-3b4e-5a98-ba86-d56c3a8e91e2"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    },
+    {
+      "key": "k2-dmarc",
+      "claim_id": "414f1408-5830-5e83-a1cf-4eca90b7e717",
+      "content": "managestrata.ca publishes no DMARC record at the apex.",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §2 (measured DNS)",
+      "epistemic_status": "VERIFIED",
+      "epistemic_rationale": "firsthand capture with documented methodology; no contradictions",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "fe5898fe-4ed0-5669-a043-6a9c30ce1955",
+      "claim_receipt_id": "a2c82b4f-424d-57ff-8292-4f3b131d3441",
+      "evidence": [
+        {
+          "evidence_id": "eefa3a47-91a9-5ba1-9ca8-161a3e79e6f6",
+          "sha256": "b086cc28d4054c55fbdfd5b2d20a39b34493f66ada2affe1481a5f390dd6cf60",
+          "provenance": "TEARDOWN.md §2 Weakness 2 — DNS TXT lookup against managestrata.ca apex, 2026-10-10. No DMARC record returned. Passive public-surface recon.",
+          "source_relation": "firsthand",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "DNS TXT query at the apex returned no DMARC record.",
+          "evidence_op_id": "ae158874-b217-58e8-8416-c01d4ff6ceea",
+          "evidence_receipt_id": "f670c6ba-7f79-5271-bebe-ff04441901b4"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    },
+    {
+      "key": "k3-errparam",
+      "claim_id": "8383afc6-90aa-5c74-b9ed-82752cfce0d3",
+      "content": "The login page reflects ?error= / ?message= query text into its banner; React-escaped (not XSS) but usable as a phishing-text primitive on the credential page.",
+      "quotation_type": "paraphrase",
+      "attribution": "teardown §2 (measured page render)",
+      "epistemic_status": "VERIFIED",
+      "epistemic_rationale": "firsthand capture with documented methodology; no contradictions",
+      "policy_version": "demo-policy-v1",
+      "claim_op_id": "f7b519f9-ebb2-583b-8487-4493c0a193bf",
+      "claim_receipt_id": "9aa47926-f6b9-50d5-ad85-08701010aaf1",
+      "evidence": [
+        {
+          "evidence_id": "03148bfa-634d-58b1-8e1b-d157b1762b2f",
+          "sha256": "d4001e0300a4d976182c56f64ce0432ccef0c6927468cfb7ed3b632ac32caedd",
+          "provenance": "TEARDOWN.md §2 Weakness 3 — live page fetch with crafted query params, render observed in returned HTML, 2026-10-10. React escaping confirmed; no exploit executed. Passive public-surface recon.",
+          "source_relation": "firsthand",
+          "integrity_status": "hash-verified",
+          "edge_relation": "supported_by",
+          "edge_rationale": "Live render confirmed reflection of crafted params; React escaping confirmed in markup.",
+          "evidence_op_id": "2a63798e-dc00-5acf-924b-808d822eb824",
+          "evidence_receipt_id": "8d4523f7-274f-5b59-86b2-cf2f50bfab4c"
+        }
+      ],
+      "contradictions": [],
+      "unknowns": [
+        "no contradictions recorded — absence of contradiction is not confirmation",
+        "wording is Paraphrase, not a verified exact quotation"
+      ]
+    }
+  ]
+}

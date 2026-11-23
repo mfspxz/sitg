@@ -1,0 +1,9 @@
+[package]
+name = "sitg-types"
+version = "0.1.0"
+edition = "2021"
+description = "SITG shared types — registry section 0.2"
+
+[dependencies]
+uuid = { workspace = true }
+serde = { workspace = true }

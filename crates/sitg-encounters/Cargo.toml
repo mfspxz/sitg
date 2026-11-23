@@ -1,0 +1,14 @@
+[package]
+name = "sitg-encounters"
+version = "0.1.0"
+edition = "2021"
+description = "SITG organelle B slice — encounter capture (B-001, B-003)"
+
+[dependencies]
+sitg-types = { path = "../sitg-types" }
+sitg-core = { path = "../sitg-core" }
+uuid = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+rusqlite = { workspace = true }
+thiserror = { workspace = true }

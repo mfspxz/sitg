@@ -1,0 +1,14 @@
+[package]
+name = "sitg-claims"
+version = "0.1.0"
+edition = "2021"
+description = "SITG organelle C slice — claims and evidence (C-001, C-005, C-006)"
+
+[dependencies]
+sitg-types = { path = "../sitg-types" }
+sitg-core = { path = "../sitg-core" }
+uuid = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+rusqlite = { workspace = true }
+thiserror = { workspace = true }
